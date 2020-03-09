@@ -1,0 +1,15 @@
+Welcome to the VTKSeries wiki!
+
+How to get started?
+
+1) Clone or Download this repository.
+2) Download the dependencies. ([HERE](https://drive.google.com/file/d/1p3Jn4_UMiXLtIsUGVDBCWx-ShnvKykRb/view?usp=sharing))
+3) Download Qt any version( incase you dont have one)
+
+PreBuild Setup:-
+1) Directly it wont build.Why? because we need to connect our source code with VTK libraries to use it.
+2) So Unzip the VTK dependencies that we downloaded , extract it and then move the folder to the Lib directory in the repository.Done..thats it.!
+
+
+Run QT -> Ctrl+o (Open project)->Select .pro file in the Repo-> BUILD. 
+--->>Finally RUN.
