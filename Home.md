@@ -3,6 +3,9 @@ Welcome to the VTKSeries wiki!
 How to get started?
 
 1) Clone or Download this repository.
+In Git terminal, command:
+git clone https://github.com/royallams/VTKSeries.git
+
 2) Download the dependencies. ([HERE](https://drive.google.com/file/d/1p3Jn4_UMiXLtIsUGVDBCWx-ShnvKykRb/view?usp=sharing))
 3) Download Qt any version( incase you dont have one)
 
